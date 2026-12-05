@@ -1,0 +1,9 @@
+#x360-blades {
+    --x360-rail-left: url("../assets/blades/carbon/blade_grey_left.svg");
+    --x360-rail-right: url("../assets/blades/carbon/blade_grey_rt.svg");
+    --x360-rail-open: url("../assets/blades/carbon/blade_grey_cut.svg");
+    --x360-wing-finish: linear-gradient(#282828, #646464 28%, #5a5a5a 67%, #3c3c3c);
+    --x360-rail-text: #fff;
+    --x360-rail-text-hover: #fff;
+    --x360-rail-text-shadow: 0 1px 2px #000;
+}

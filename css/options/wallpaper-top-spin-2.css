@@ -1,0 +1,9 @@
+@import url("guide-top-spin-2.css") layer(x360-wallpaper-guide);
+@import url("trim-glass.css") layer(x360-wallpaper-trim);
+
+:root {
+    --x360-wallpaper-1: url("../assets/wallpapers/top-spin-2/1.webp");
+    --x360-wallpaper-tint-1: #5590b0;
+    --x360-wallpaper-2: url("../assets/wallpapers/top-spin-2/2.webp");
+    --x360-wallpaper-tint-2: #508cad;
+}

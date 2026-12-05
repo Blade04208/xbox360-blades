@@ -13,6 +13,19 @@ html[data-x360-popup] #browserview_target,
 
 /* Main guide menu */
 
+/* Steam sizes the MainMenu browser view from this placeholder in Big Picture. */
+.BasicUiRoot:not([data-x360-off]) ._1PGlK8mZ0CDISnm-gwJqo.ViewPlaceholder:not(._26eRZxfJYfD_NywcU-TRuh) {
+    width: min(336px, 55vw) !important;
+}
+
+html[data-x360-popup="MainMenu"] #MainNavMenuContainer .Menu {
+    width: min(336px, 100%) !important;
+}
+
+html[data-x360-popup="MainMenu"] #MainNavMenuContainer .Menu:not(.Open) {
+    transform: translateX(-100%);
+}
+
 #MainNavMenuContainer .Menu,
 #QuickAccess-Menu.QuickAccessMenu {
     --guide-rail-width: 56px;
@@ -25,7 +38,7 @@ html[data-x360-popup] #browserview_target,
         url("../assets/guide/rail.svg") right var(--guide-rail-top) / var(--guide-rail-width) var(--guide-rail-height) no-repeat,
         url("../assets/guide/header.svg") top / 100% var(--guide-header-height) no-repeat,
         url("../assets/guide/footer.svg") bottom / 100% var(--guide-footer-height) no-repeat,
-        url("../assets/guide/glass.png") repeat !important;
+        var(--x360-guide-background, url("../assets/guide/glass.png")) repeat !important;
     border-radius: 0 !important;
     box-shadow: none !important;
     color: #171a15 !important;
@@ -134,7 +147,7 @@ html[data-x360-popup] #browserview_target,
         url("../assets/guide/rail-left.svg") left var(--guide-rail-top) / var(--guide-rail-width) var(--guide-rail-height) no-repeat,
         url("../assets/guide/header.svg") top / 100% var(--guide-header-height) no-repeat,
         url("../assets/guide/footer.svg") bottom / 100% var(--guide-footer-height) no-repeat,
-        url("../assets/guide/glass.png") repeat !important;
+        var(--x360-guide-background, url("../assets/guide/glass.png")) repeat !important;
 }
 
 #QuickAccess-Menu>.Menu {

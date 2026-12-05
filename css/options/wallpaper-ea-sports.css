@@ -1,0 +1,8 @@
+@import url("guide-ea-sports.css") layer(x360-wallpaper-guide);
+
+:root {
+    --x360-wallpaper-1: url("../assets/wallpapers/ea-sports/1.webp");
+    --x360-wallpaper-tint-1: #9e8458;
+    --x360-wallpaper-2: url("../assets/wallpapers/ea-sports/2.webp");
+    --x360-wallpaper-tint-2: #aaacae;
+}

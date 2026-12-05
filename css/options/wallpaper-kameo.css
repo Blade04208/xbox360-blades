@@ -1,0 +1,13 @@
+@import url("guide-kameo.css") layer(x360-wallpaper-guide);
+@import url("trim-glass.css") layer(x360-wallpaper-trim);
+
+:root {
+    --x360-wallpaper-1: url("../assets/wallpapers/kameo/1.webp");
+    --x360-wallpaper-tint-1: #df7c4b;
+    --x360-wallpaper-2: url("../assets/wallpapers/kameo/2.webp");
+    --x360-wallpaper-tint-2: #96b280;
+    --x360-wallpaper-3: url("../assets/wallpapers/kameo/3.webp");
+    --x360-wallpaper-tint-3: #5b8be2;
+    --x360-wallpaper-4: url("../assets/wallpapers/kameo/4.webp");
+    --x360-wallpaper-tint-4: #bdcae6;
+}

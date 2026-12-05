@@ -1,0 +1,12 @@
+@import url("guide-tony-hawk.css") layer(x360-wallpaper-guide);
+
+:root {
+    --x360-wallpaper-1: url("../assets/wallpapers/tony-hawk/1.webp");
+    --x360-wallpaper-tint-1: #de43e1;
+    --x360-wallpaper-2: url("../assets/wallpapers/tony-hawk/2.webp");
+    --x360-wallpaper-tint-2: #db46df;
+    --x360-wallpaper-3: url("../assets/wallpapers/tony-hawk/3.webp");
+    --x360-wallpaper-tint-3: #d945df;
+    --x360-wallpaper-4: url("../assets/wallpapers/tony-hawk/4.webp");
+    --x360-wallpaper-tint-4: #d54ed9;
+}

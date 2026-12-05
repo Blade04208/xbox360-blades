@@ -1,7 +1,7 @@
 (async () => {
   const selector =
     "._3YTh805w3-xgPkHE_22XcA:has(.mJ3Nu2ja1CSqf_qU1GD_b):not(:has(._6MT2UJrz5bk1FX-saHB-i))";
-  const assetBase = "https://millennium.host/v1/themes/X360-Blades/assets/notifications/";
+  const assetBase = new URL("../assets/notifications/", import.meta.url).href;
   let tracks;
   const sprites = new Map();
   try {

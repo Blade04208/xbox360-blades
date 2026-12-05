@@ -13,7 +13,11 @@
     --x360-bg-dark: #a85415;
     --x360-wing-tint: url("../assets/blades/blade_1_bgcolor.svg");
     --x360-jewel: url("../assets/blades/blade_1_jewel.svg");
-    --x360-plate: linear-gradient(#f6f8f6, #b4bfc3);
+    --x360-themed-plate: linear-gradient(
+        color-mix(in srgb, var(--x360-wallpaper-tint) 18%, #fff),
+        color-mix(in srgb, var(--x360-wallpaper-tint) 40%, #d8e1e4)
+    );
+    --x360-plate: var(--x360-themed-plate, linear-gradient(#f6f8f6, #b4bfc3));
     --x360-focus: linear-gradient(#a9d43c, #5a9612);
     background: #20262a !important;
 }
@@ -75,9 +79,10 @@
 }
 
 #x360-blades button {
-    --rail: url("../assets/blades/blade_grey_left.svg");
+    --rail: var(--x360-rail-left, url("../assets/blades/default/blade_grey_left.svg"));
     background-image: var(--rail);
-    color: #282624;
+    color: var(--x360-rail-text, #282624);
+    text-shadow: var(--x360-rail-text-shadow, none);
     font: 400 26px / 1 var(--x360-font);
     pointer-events: auto;
     cursor: pointer;
@@ -86,11 +91,11 @@
 #x360-blades button[data-side="right"] {
     width: 161px;
     left: calc(100% - var(--slot) * var(--step) - 161px);
-    --rail: url("../assets/blades/blade_grey_rt.svg");
+    --rail: var(--x360-rail-right, url("../assets/blades/default/blade_grey_rt.svg"));
 }
 
 #x360-blades button[data-side="open"] {
-    --rail: url("../assets/blades/blade_grey_cut.svg");
+    --rail: var(--x360-rail-open, url("../assets/blades/default/blade_grey_cut.svg"));
     pointer-events: none;
 }
 
@@ -120,7 +125,7 @@
 }
 
 #x360-blades button:is(:hover, :focus-visible) span {
-    color: #0c1319;
+    color: var(--x360-rail-text-hover, #0c1319);
 }
 
 #x360-blades button:focus-visible {
@@ -135,7 +140,7 @@
     width: calc(var(--wing) + 92px);
     z-index: 1;
     mask: url("../assets/blades/wing-mask.svg") center / 100% 100%;
-    background: url("../assets/blades/wing-rim.svg") center / 100% 100%, linear-gradient(#d8d8d8f7, #eeeeeef4 46%, #bcbcbce8 77%, #edededef), var(--x360-wing-tint) center / 100% 100%;
+    background: url("../assets/blades/wing-rim.svg") center / 100% 100%, var(--x360-wing-finish, linear-gradient(#d8d8d8f7, #eeeeeef4 46%, #bcbcbce8 77%, #edededef)), var(--x360-wing-tint) center / 100% 100%;
     pointer-events: none;
 }
 
@@ -215,6 +220,8 @@
     inset: 0 calc(var(--x360-right) - 70px) 0 calc(var(--x360-left) - 80px);
     --band-corner: 62px;
     --band-rise: 62px;
+    --panel-wash: color-mix(in srgb, color-mix(in srgb, var(--x360-wallpaper-tint) 32%, #fff) 42%, transparent);
+    background: linear-gradient(var(--panel-wash), var(--panel-wash)) center 92px / 100% calc(100% - 92px - var(--x360-foot)) no-repeat;
 }
 
 .BasicUiRoot[data-blade="4"]:not([data-x360-detail]) #x360-blades .x360-bands {
@@ -643,6 +650,33 @@
     will-change: transform;
 }
 
+#x360-blades>.x360-blade-wallpaper {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: var(--x360-wallpaper, none) center / cover no-repeat;
+}
+
+.BasicUiRoot:is([data-blade="1"], [data-blade="5"]) {
+    --x360-wallpaper: var(--x360-wallpaper-1);
+    --x360-wallpaper-tint: var(--x360-wallpaper-tint-1);
+}
+
+.BasicUiRoot[data-blade="2"] {
+    --x360-wallpaper: var(--x360-wallpaper-2);
+    --x360-wallpaper-tint: var(--x360-wallpaper-tint-2);
+}
+
+.BasicUiRoot[data-blade="3"] {
+    --x360-wallpaper: var(--x360-wallpaper-3);
+    --x360-wallpaper-tint: var(--x360-wallpaper-tint-3);
+}
+
+.BasicUiRoot[data-blade="4"] {
+    --x360-wallpaper: var(--x360-wallpaper-4);
+    --x360-wallpaper-tint: var(--x360-wallpaper-tint-4);
+}
+
 #x360-blades>.x360-blade-background,
 .x360-blade-background::before,
 .x360-blade-background::after {
@@ -793,8 +827,8 @@
 }
 
 #x360-blades button[data-x360-hot] span {
-    color: #0c1319;
-    text-shadow: 0 1px 0 #fff;
+    color: var(--x360-rail-text-hover, #0c1319);
+    text-shadow: var(--x360-rail-text-shadow, 0 1px 0 #fff);
 }
 
 

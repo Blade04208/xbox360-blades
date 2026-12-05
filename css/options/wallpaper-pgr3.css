@@ -1,0 +1,13 @@
+@import url("guide-pgr3.css") layer(x360-wallpaper-guide);
+@import url("trim-carbon.css") layer(x360-wallpaper-trim);
+
+:root {
+    --x360-wallpaper-1: url("../assets/wallpapers/pgr3/1.webp");
+    --x360-wallpaper-tint-1: #cc6209;
+    --x360-wallpaper-2: url("../assets/wallpapers/pgr3/2.webp");
+    --x360-wallpaper-tint-2: #860f0d;
+    --x360-wallpaper-3: url("../assets/wallpapers/pgr3/3.webp");
+    --x360-wallpaper-tint-3: #d4690e;
+    --x360-wallpaper-4: url("../assets/wallpapers/pgr3/4.webp");
+    --x360-wallpaper-tint-4: #8a1211;
+}

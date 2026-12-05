@@ -1,0 +1,13 @@
+@import url("guide-halo-2.css") layer(x360-wallpaper-guide);
+@import url("trim-glass.css") layer(x360-wallpaper-trim);
+
+:root {
+    --x360-wallpaper-1: url("../assets/wallpapers/halo-2/1.webp");
+    --x360-wallpaper-tint-1: #1a6499;
+    --x360-wallpaper-2: url("../assets/wallpapers/halo-2/2.webp");
+    --x360-wallpaper-tint-2: #1d5487;
+    --x360-wallpaper-3: url("../assets/wallpapers/halo-2/3.webp");
+    --x360-wallpaper-tint-3: #06486a;
+    --x360-wallpaper-4: url("../assets/wallpapers/halo-2/4.webp");
+    --x360-wallpaper-tint-4: #175695;
+}

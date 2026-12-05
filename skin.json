@@ -2,16 +2,250 @@
   "name": "Xbox 360 Blades",
   "author": "tameranian, Blade0",
   "description": "Jump In to 2010 again",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "github": {
     "owner": "Blade04208",
     "repo_name": "xbox360-blades"
   },
   "discord_support": {
-    "inviteCodeExcludingLink": "https://discord.gg/XTemK53jWx"
+    "inviteCodeExcludingLink": "XTemK53jWx"
   },
-  "header_image": "https://blade04208.github.io/xbox360-blades/assets/meta/banner.png",
+  "header_image": "https://blade04208.github.io/xbox360-blades/assets/meta/header.gif",
   "splash_image": "https://blade04208.github.io/xbox360-blades/assets/meta/banner.png",
+  "Conditions": {
+    "Dashboard Wallpaper": {
+      "description": "Choose a set of original Xbox 360 wallpapers. The artwork changes with the active blade.",
+      "tab": "Blades",
+      "default": "Default",
+      "values": {
+        "Default": {},
+        "EA Sports": {
+          "TargetCss": {
+            "affects": [
+              "^Steam Big Picture Mode$"
+            ],
+            "src": "css/options/wallpaper-ea-sports.css"
+          }
+        },
+        "Gun": {
+          "TargetCss": {
+            "affects": [
+              "^Steam Big Picture Mode$"
+            ],
+            "src": "css/options/wallpaper-gun.css"
+          }
+        },
+        "Halo 2": {
+          "TargetCss": {
+            "affects": [
+              "^Steam Big Picture Mode$"
+            ],
+            "src": "css/options/wallpaper-halo-2.css"
+          }
+        },
+        "Interserv": {
+          "TargetCss": {
+            "affects": [
+              "^Steam Big Picture Mode$"
+            ],
+            "src": "css/options/wallpaper-interserv.css"
+          }
+        },
+        "Kameo": {
+          "TargetCss": {
+            "affects": [
+              "^Steam Big Picture Mode$"
+            ],
+            "src": "css/options/wallpaper-kameo.css"
+          }
+        },
+        "Project Gotham Racing 3": {
+          "TargetCss": {
+            "affects": [
+              "^Steam Big Picture Mode$"
+            ],
+            "src": "css/options/wallpaper-pgr3.css"
+          }
+        },
+        "The Darkness": {
+          "TargetCss": {
+            "affects": [
+              "^Steam Big Picture Mode$"
+            ],
+            "src": "css/options/wallpaper-the-darkness.css"
+          }
+        },
+        "Tony Hawk’s American Wasteland": {
+          "TargetCss": {
+            "affects": [
+              "^Steam Big Picture Mode$"
+            ],
+            "src": "css/options/wallpaper-tony-hawk.css"
+          }
+        },
+        "Top Spin 2": {
+          "TargetCss": {
+            "affects": [
+              "^Steam Big Picture Mode$"
+            ],
+            "src": "css/options/wallpaper-top-spin-2.css"
+          }
+        }
+      }
+    },
+    "Dashboard Color Theme": {
+      "description": "Default follows the wallpaper pack’s theme when it has one. Choose Carbon or Glass to override it.",
+      "tab": "Blades",
+      "default": "Default",
+      "values": {
+        "Default": {},
+        "Carbon": {
+          "TargetCss": {
+            "affects": [
+              "^Steam Big Picture Mode$"
+            ],
+            "src": "css/options/trim-carbon.css"
+          }
+        },
+        "Glass": {
+          "TargetCss": {
+            "affects": [
+              "^Steam Big Picture Mode$"
+            ],
+            "src": "css/options/trim-glass.css"
+          }
+        }
+      }
+    },
+    "Guide Background": {
+      "description": "Default follows the wallpaper pack’s background. Choose another one to override it.",
+      "tab": "Blades",
+      "default": "Default",
+      "values": {
+        "Default": {},
+        "Pearl": {
+          "TargetCss": {
+            "affects": [
+              "^Steam Big Picture Mode$"
+            ],
+            "src": "css/options/guide-pearl.css"
+          }
+        },
+        "Carbon": {
+          "TargetCss": {
+            "affects": [
+              "^Steam Big Picture Mode$"
+            ],
+            "src": "css/options/guide-carbon.css"
+          }
+        },
+        "Bubbles": {
+          "TargetCss": {
+            "affects": [
+              "^Steam Big Picture Mode$"
+            ],
+            "src": "css/options/guide-bubbles.css"
+          }
+        },
+        "Fiber": {
+          "TargetCss": {
+            "affects": [
+              "^Steam Big Picture Mode$"
+            ],
+            "src": "css/options/guide-fiber.css"
+          }
+        },
+        "H2O": {
+          "TargetCss": {
+            "affects": [
+              "^Steam Big Picture Mode$"
+            ],
+            "src": "css/options/guide-h2o.css"
+          }
+        },
+        "Sahara": {
+          "TargetCss": {
+            "affects": [
+              "^Steam Big Picture Mode$"
+            ],
+            "src": "css/options/guide-sahara.css"
+          }
+        },
+        "Wood": {
+          "TargetCss": {
+            "affects": [
+              "^Steam Big Picture Mode$"
+            ],
+            "src": "css/options/guide-wood.css"
+          }
+        },
+        "EA Sports": {
+          "TargetCss": {
+            "affects": [
+              "^Steam Big Picture Mode$"
+            ],
+            "src": "css/options/guide-ea-sports.css"
+          }
+        },
+        "Gun": {
+          "TargetCss": {
+            "affects": [
+              "^Steam Big Picture Mode$"
+            ],
+            "src": "css/options/guide-gun.css"
+          }
+        },
+        "Halo 2": {
+          "TargetCss": {
+            "affects": [
+              "^Steam Big Picture Mode$"
+            ],
+            "src": "css/options/guide-halo-2.css"
+          }
+        },
+        "Kameo": {
+          "TargetCss": {
+            "affects": [
+              "^Steam Big Picture Mode$"
+            ],
+            "src": "css/options/guide-kameo.css"
+          }
+        },
+        "Project Gotham Racing 3": {
+          "TargetCss": {
+            "affects": [
+              "^Steam Big Picture Mode$"
+            ],
+            "src": "css/options/guide-pgr3.css"
+          }
+        },
+        "The Darkness": {
+          "TargetCss": {
+            "affects": [
+              "^Steam Big Picture Mode$"
+            ],
+            "src": "css/options/guide-the-darkness.css"
+          }
+        },
+        "Tony Hawk’s American Wasteland": {
+          "TargetCss": {
+            "affects": [
+              "^Steam Big Picture Mode$"
+            ],
+            "src": "css/options/guide-tony-hawk.css"
+          }
+        },
+        "Top Spin 2": {
+          "TargetCss": {
+            "affects": [
+              "^Steam Big Picture Mode$"
+            ],
+            "src": "css/options/guide-top-spin-2.css"
+          }
+        }
+      }
+    }
+  },
   "Patches": [
     {
       "MatchRegexString": "https://(store\\.steampowered|steamcommunity)\\.com.*",

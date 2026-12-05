@@ -1,0 +1,12 @@
+@import url("guide-gun.css") layer(x360-wallpaper-guide);
+
+:root {
+    --x360-wallpaper-1: url("../assets/wallpapers/gun/1.webp");
+    --x360-wallpaper-tint-1: #bda082;
+    --x360-wallpaper-2: url("../assets/wallpapers/gun/2.webp");
+    --x360-wallpaper-tint-2: #c09f6f;
+    --x360-wallpaper-3: url("../assets/wallpapers/gun/3.webp");
+    --x360-wallpaper-tint-3: #cbad7d;
+    --x360-wallpaper-4: url("../assets/wallpapers/gun/4.webp");
+    --x360-wallpaper-tint-4: #b7a869;
+}

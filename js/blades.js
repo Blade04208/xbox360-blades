@@ -1,7 +1,7 @@
 (() => {
   if (window.__x360Blades) return;
   window.__x360Blades = true;
-  const BASE = "https://millennium.host/v1/themes/X360-Blades/css/";
+  const BASE = new URL("../css/", import.meta.url).href;
   const POPUP_SHEETS = ["font.css", "glyphs.css", "keyboard.css", "guide.css"];
   const BLADES = [
     {
@@ -126,10 +126,13 @@
     const background = document.createElement("div");
     background.className = "x360-blade-background";
     background.setAttribute("aria-hidden", "true");
+    const wallpaper = document.createElement("div");
+    wallpaper.className = "x360-blade-wallpaper";
+    wallpaper.setAttribute("aria-hidden", "true");
     const bands = document.createElement("div");
     bands.className = "x360-bands";
     bands.setAttribute("aria-hidden", "true");
-    nav.append(background, bands);
+    nav.append(background, wallpaper, bands);
     jewel = document.createElement("div");
     jewel.className = "x360-jewel";
     nav.append(jewel);
@@ -206,6 +209,10 @@
     doc.body.append(holder.firstChild);
   }
   function stylePopups() {
+    const guideSheets = ["options/wallpaper-", "options/guide-"].flatMap((prefix) => {
+      const link = document.head.querySelector(`link[rel="stylesheet"][href^="${BASE}${prefix}"]`);
+      return link ? [link.href.slice(BASE.length)] : [];
+    });
     const trees = getGamepadWindow()?.m_FocusNavContext?.m_rgGamepadNavigationTrees || [];
     for (const tree of trees) {
       let doc;
@@ -220,6 +227,12 @@
       if (menu && clock && menu.dataset.x360Time !== clock) menu.dataset.x360Time = clock;
       ensureDefs(doc);
       addStylesheets(doc, POPUP_SHEETS);
+      if (menu || doc.querySelector("#QuickAccess-Menu")) {
+        for (const link of doc.head.querySelectorAll('link[data-x360^="options/guide-"], link[data-x360^="options/wallpaper-"]')) {
+          if (!guideSheets.includes(link.dataset.x360)) link.remove();
+        }
+        addStylesheets(doc, guideSheets);
+      }
       doc.documentElement.dataset.x360Popup = (doc.title || "").replace(/_uid\d+$/, "");
     }
   }

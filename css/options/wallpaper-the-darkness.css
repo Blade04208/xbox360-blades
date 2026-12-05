@@ -1,0 +1,13 @@
+@import url("guide-the-darkness.css") layer(x360-wallpaper-guide);
+@import url("trim-carbon.css") layer(x360-wallpaper-trim);
+
+:root {
+    --x360-wallpaper-1: url("../assets/wallpapers/the-darkness/1.webp");
+    --x360-wallpaper-tint-1: #4e5270;
+    --x360-wallpaper-2: url("../assets/wallpapers/the-darkness/2.webp");
+    --x360-wallpaper-tint-2: #2e4c7a;
+    --x360-wallpaper-3: url("../assets/wallpapers/the-darkness/3.webp");
+    --x360-wallpaper-tint-3: #26517d;
+    --x360-wallpaper-4: url("../assets/wallpapers/the-darkness/4.webp");
+    --x360-wallpaper-tint-4: #495083;
+}
